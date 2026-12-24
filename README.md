@@ -49,6 +49,12 @@ pip install -r requirements.txt
 
 Run the notebooks sequentially (`01` → `02` → `03`). Raw TSV datasets and generated Parquet/TSV artifacts are excluded via `.gitignore`.
 
+## Design Notes
+
+| EDA & Blocking (v1) | Feature Engineering & LightGBM | v2 Upgrades (French + 7-Channel) |
+|---|---|---|
+| ![Image 1](assets/image1.jpg) | ![Image 2](assets/image2.jpg) | ![Image 3](assets/image3.jpg) |
+
 ## Authors
 * **Abdullah Zaidi** — ZHCET, Aligarh Muslim University
 * **Mohd Arslaan Azam** — ZHCET, Aligarh Muslim University
