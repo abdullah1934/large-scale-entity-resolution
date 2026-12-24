@@ -53,7 +53,7 @@ Run the notebooks sequentially (`01` → `02` → `03`). Raw TSV datasets and ge
 
 | EDA & Blocking (v1) | Feature Engineering & LightGBM | v2 Upgrades (French + 7-Channel) |
 |---|---|---|
-| ![Image 1](assets/image1.jpg) | ![Image 2](assets/image2.jpg) | ![Image 3](assets/image3.jpg) |
+| ![Image 1](assets/image1.jpeg) | ![Image 2](assets/image2.jpeg) | ![Image 3](assets/image3.jpeg) |
 
 ## Authors
 * **Abdullah Zaidi** — ZHCET, Aligarh Muslim University
