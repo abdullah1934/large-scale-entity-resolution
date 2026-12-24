@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+lightgbm
+rapidfuzz
+Unidecode
+joblib
+psutil

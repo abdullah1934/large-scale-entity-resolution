@@ -1,0 +1,25 @@
+### 2. `.gitignore`
+```gitignore
+# Datasets and generated artifacts
+data/
+output/
+checkpoints/
+*.tsv
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.log
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
